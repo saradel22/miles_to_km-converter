@@ -1,2 +1,12 @@
-# miles_to_km-converter
-A simple GUI application that converts miles to kilometers using Python and Tkinter.
+# Miles to Kilometer Converter
+
+A simple GUI application that converts miles to kilometers.
+
+## Features
+- User input for miles
+- Instant conversion to kilometers
+- Simple graphical interface
+
+## Technologies
+- Python
+- Tkinter
